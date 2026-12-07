@@ -1,0 +1,567 @@
+{
+ "assistantName": "MMG Virtual Concierge",
+ "assistantSubtitle": "Automated business assistant",
+ "fallback": "I don't have an answer for that yet. I'm an automated assistant with answers about our services, quotes, and how to reach us. You can ask about a service, or reach a real person by calling 903.277.8582, emailing mcdowellmediahq@gmail.com, or using the quote request form on this page.",
+ "greeting": "Hi, I'm the MMG Virtual Concierge, an automated business assistant for McDowell Media Group. I can explain our services, answer common questions, and help you find the right service or start a quote request. What would you like to know?",
+ "intents": [
+  {
+   "answer": "Google Ads management covers complete campaign setup and management, strategic keyword research, local and regional audience targeting, professional ad copy, advertising budget optimization, conversion and performance tracking, and ongoing campaign monitoring and adjustments, with transparent performance reporting. Our active Google Ads case study is EasTex Services, a chimney sweep business. We manage their campaigns, keyword research, geographic targeting, ad copy, budget optimization, campaign troubleshooting, and ongoing performance monitoring. Kody says, \"I do not miss the mark.\"",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?",
+    "Do you offer monthly support?"
+   ],
+   "id": "google-ads",
+   "keywords": [
+    "google ads",
+    "google ad",
+    "adwords",
+    "ppc",
+    "advertising",
+    "ads",
+    "eastex"
+   ],
+   "quoteLabel": "Request a quote for Google Ads",
+   "quoteService": "Google Ads management"
+  },
+  {
+   "answer": "An electronic press kit, or EPK, is a polished online package for artists and performers. It brings together your bio, photos, music, videos, and booking details in one place you can share with venues and promoters.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "epk",
+   "keywords": [
+    "epk",
+    "press kit",
+    "presskit",
+    "electronic press"
+   ],
+   "quoteLabel": "Request a quote for a press kit",
+   "quoteService": "Electronic press kit"
+  },
+  {
+   "answer": "Logo design and brand identity gives your business a distinctive logo and a consistent look, from colors and fonts to the files you need to use your logo everywhere, on your website, social pages, and printed materials.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "logo",
+   "keywords": [
+    "logo",
+    "logos",
+    "branding",
+    "brand identity",
+    "brand",
+    "identity"
+   ],
+   "quoteLabel": "Request a quote for a logo",
+   "quoteService": "Logo or branding"
+  },
+  {
+   "answer": "Print and marketing design covers printed and digital marketing pieces such as flyers, brochures, and business cards, designed to match your brand.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "print",
+   "keywords": [
+    "print",
+    "flyer",
+    "flyers",
+    "brochure",
+    "brochures",
+    "business card",
+    "business cards",
+    "poster",
+    "posters",
+    "marketing design"
+   ],
+   "quoteLabel": "Request a quote for print design",
+   "quoteService": "Print or marketing design"
+  },
+  {
+   "answer": "A custom website is designed and built for your business, with your services, photos, and contact details, plus a quote request form so customers can reach you. Every site is tested on phones and computers before it goes live. We also offer ongoing monthly support after launch.",
+   "chips": [
+    "How do I get a quote?",
+    "Do you offer monthly support?",
+    "Tell me about Google Ads"
+   ],
+   "id": "website",
+   "keywords": [
+    "website",
+    "websites",
+    "web site",
+    "web design",
+    "webpage",
+    "site"
+   ],
+   "quoteLabel": "Request a quote for a website",
+   "quoteService": "Custom website"
+  },
+  {
+   "answer": "Digital products and business tools are practical items for your business, such as forms, onboarding documents, proposals, and simple systems that help you stay organized and save time.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "digital-products",
+   "keywords": [
+    "digital product",
+    "digital products",
+    "digital tool",
+    "digital tools",
+    "business tool",
+    "business tools",
+    "invoice",
+    "proposal",
+    "onboarding"
+   ],
+   "quoteLabel": "Request a quote",
+   "quoteService": "Something else"
+  },
+  {
+   "answer": "Digital marketing and brand strategy is a clear plan for how your business shows up online, so your website, social pages, and marketing work together to bring in customers.",
+   "chips": [
+    "Tell me about Google Ads",
+    "How do I get a quote?"
+   ],
+   "id": "marketing-strategy",
+   "keywords": [
+    "marketing",
+    "strategy",
+    "social media",
+    "promote",
+    "promotion",
+    "visibility",
+    "brand strategy"
+   ],
+   "quoteLabel": "Request a quote for marketing",
+   "quoteService": "Digital marketing or strategy"
+  },
+  {
+   "answer": "Technology training and guidance is plain-language help with the tools your business uses, so you feel confident using them day to day.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "training",
+   "keywords": [
+    "training",
+    "learn",
+    "teach",
+    "guidance",
+    "course",
+    "help me use"
+   ],
+   "quoteLabel": "Request a quote for training",
+   "quoteService": "Technology training"
+  },
+  {
+   "answer": "Workflow automation takes repetitive work off your plate with simple systems, such as follow-ups and routine tasks, so your business runs more smoothly.",
+   "chips": [
+    "How do I get a quote?",
+    "Do you offer monthly support?"
+   ],
+   "id": "automation",
+   "keywords": [
+    "automation",
+    "automate",
+    "workflow",
+    "repetitive",
+    "follow up",
+    "follow-up"
+   ],
+   "quoteLabel": "Request a quote for automation",
+   "quoteService": "Business support or automation"
+  },
+  {
+   "answer": "Digital business support is ongoing help with the digital side of your business, from updates and forms to day-to-day support. It is available month to month, so you can get help when you need it without a long commitment.",
+   "chips": [
+    "Do you offer monthly support?",
+    "How do I get a quote?"
+   ],
+   "id": "business-support",
+   "keywords": [
+    "support",
+    "maintenance",
+    "updates",
+    "ongoing help",
+    "help with my business"
+   ],
+   "quoteLabel": "Request a quote for business support",
+   "quoteService": "Business support or automation"
+  },
+  {
+   "answer": "Yes, ongoing monthly support is available. We work with businesses month to month on marketing and business support, not just one-off projects. Tell us what you need in the quote form and Kody will follow up.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "monthly",
+   "keywords": [
+    "monthly",
+    "monthly support",
+    "month to month",
+    "ongoing",
+    "retainer",
+    "every month"
+   ],
+   "quoteLabel": "Go to the quote form",
+   "quoteService": null
+  },
+  {
+   "answer": "Pricing depends on the project, so we give a clear price after learning what you need. The best next step is the quote request form on this page. Kody reviews each request and follows up with a clear price. There is no obligation.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "pricing",
+   "keywords": [
+    "cost",
+    "costs",
+    "price",
+    "prices",
+    "pricing",
+    "how much",
+    "charge",
+    "fee",
+    "rates",
+    "how much does",
+    "how much is"
+   ],
+   "quoteLabel": "Go to the quote form",
+   "quoteService": null
+  },
+  {
+   "answer": "To get a quote, fill out the quote request form on this page with your name, email, and a little about your project. Kody reviews each request herself and follows up with a clear price. There is no obligation. You can also call or text 903.277.8582 or email mcdowellmediahq@gmail.com.",
+   "chips": [
+    "What services do you offer?",
+    "Tell me about Google Ads"
+   ],
+   "id": "quote",
+   "keywords": [
+    "quote",
+    "get started",
+    "start",
+    "request",
+    "how do i",
+    "sign up",
+    "get a quote"
+   ],
+   "quoteLabel": "Go to the quote form",
+   "quoteService": null
+  },
+  {
+   "answer": "We are proudly serving Texarkana and businesses nationwide. We work with clients remotely across Arkansas, Texas, Oklahoma, and Louisiana, as well as across the country. Wherever you are, you can reach us by phone, email, or the quote form on this page.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "area",
+   "keywords": [
+    "texarkana",
+    "located",
+    "location",
+    "where are you",
+    "service area",
+    "outside texarkana",
+    "remote",
+    "arkansas",
+    "oklahoma",
+    "louisiana",
+    "nationwide",
+    "do you travel",
+    "work with"
+   ],
+   "quoteLabel": null,
+   "quoteService": null
+  },
+  {
+   "answer": "You can reach us by phone at 903.277.8582, by email at mcdowellmediahq@gmail.com, or through the quote request form on this page. Kody reviews each request herself.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "contact",
+   "keywords": [
+    "contact",
+    "phone",
+    "call",
+    "email",
+    "reach you",
+    "talk to",
+    "speak to",
+    "number",
+    "get in touch"
+   ],
+   "quoteLabel": "Go to the quote form",
+   "quoteService": null
+  },
+  {
+   "answer": "After you send a quote request, Kody reviews it herself and follows up with a clear price and next steps. If you do not hear back in a couple of days, call or text 903.277.8582.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "after-quote",
+   "keywords": [
+    "what happens",
+    "then what",
+    "when will",
+    "hear back",
+    "how long until",
+    "how long before",
+    "response",
+    "after i",
+    "after you"
+   ],
+   "quoteLabel": null,
+   "quoteService": null
+  },
+  {
+   "id": "timeline",
+   "answer": "Timelines depend on the project and what is involved, so we give you a clear timeline with your quote. The best next step is the quote request form on this page. Kody reviews each request and follows up with a clear price and next steps. There is no obligation.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "keywords": [
+    "how long does",
+    "how long will",
+    "how long to",
+    "how long does it take",
+    "take to build",
+    "how long to build",
+    "timeline",
+    "turnaround",
+    "build time"
+   ],
+   "quoteLabel": "Go to the quote form",
+   "quoteService": null
+  },
+  {
+   "answer": "We don't list set office hours. The best way to reach us is by phone at 903.277.8582, by email at mcdowellmediahq@gmail.com, or through the quote request form, and Kody will follow up.",
+   "chips": [
+    "How do I get a quote?"
+   ],
+   "id": "hours",
+   "keywords": [
+    "hours",
+    "open",
+    "when are you open",
+    "available"
+   ],
+   "quoteLabel": "Go to the quote form",
+   "quoteService": null
+  },
+  {
+   "answer": "I'm an automated assistant, so for a real person, the fastest way is to call or text Kody at 903.277.8582, email mcdowellmediahq@gmail.com, or send a quote request through the form on this page. Kody reviews each request herself.",
+   "chips": [
+    "How do I get a quote?"
+   ],
+   "id": "human",
+   "keywords": [
+    "human",
+    "real person",
+    "talk to a real person",
+    "speak to a real person",
+    "talk to someone",
+    "speak to someone",
+    "person",
+    "someone",
+    "agent",
+    "representative",
+    "kody",
+    "owner",
+    "founder"
+   ],
+   "quoteLabel": "Go to the quote form",
+   "quoteService": null
+  },
+  {
+   "answer": "I'm the MMG Virtual Concierge, an automated business assistant. I can explain our ten services, answer common questions, and help you start a quote request. Try asking about a service, such as Google Ads or a custom website, or ask how to get a quote.",
+   "chips": [
+    "What services do you offer?",
+    "Tell me about Google Ads",
+    "How do I get a quote?"
+   ],
+   "id": "help",
+   "keywords": [
+    "help",
+    "what can you do",
+    "how does this work",
+    "how do you work"
+   ],
+   "quoteLabel": null,
+   "quoteService": null
+  },
+  {
+   "answer": "Hello. I'm the MMG Virtual Concierge, an automated business assistant. I can explain our services, answer common questions, or help you start a quote request. What would you like to know?",
+   "chips": [
+    "What services do you offer?",
+    "Tell me about Google Ads",
+    "How do I get a quote?"
+   ],
+   "id": "greeting",
+   "keywords": [
+    "hello",
+    "hi",
+    "hey",
+    "good morning",
+    "good afternoon",
+    "good evening"
+   ],
+   "quoteLabel": null,
+   "quoteService": null
+  },
+  {
+   "answer": "You're welcome. Anything else I can help with?",
+   "chips": [
+    "What services do you offer?",
+    "How do I get a quote?"
+   ],
+   "id": "thanks",
+   "keywords": [
+    "thanks",
+    "thank you",
+    "great",
+    "awesome",
+    "perfect",
+    "helpful"
+   ],
+   "quoteLabel": null,
+   "quoteService": null
+  },
+  {
+   "answer": "We offer ten services: custom websites, electronic press kits, logo design and brand identity, print and marketing design, digital products and business tools, digital marketing and brand strategy, technology training, digital business support, workflow automation, and Google Ads management. We also offer ongoing monthly support. Ask me about any one of them and I can explain what it includes.",
+   "chips": [
+    "Tell me about Google Ads",
+    "What does a website include?",
+    "How do I get a quote?"
+   ],
+   "id": "services",
+   "keywords": [
+    "service",
+    "services",
+    "offer",
+    "offers",
+    "offering",
+    "what do you do",
+    "do you do",
+    "help with"
+   ],
+   "quoteLabel": "Go to the quote form",
+   "quoteService": null
+  },
+  {
+   "answer": "Here are eight recent projects. Permanently Yours Amy, a website and brochure for a permanent cosmetics business, at permanentlyyoursamy.com. Big Texas Radio, a website for an independent Texas radio station, at big-texas-radio.com. Hells Half Acre, an electronic press kit for a musical act, at mcdowellmediagroup.github.io/HellsHalfAcre-EPK. Sadie Lee, a website and electronic press kit for a Texas country artist, at sadieleemusic.com. Big Spring, a band website for a West Texas country rock band, at mcdowellmediagroup.github.io/TheBandBigSpring. Gel Elegance, a website for a beauty and nail studio, at gelelegancenailstudio.com. Mary Clare, a website, electronic press kit, and branding for a Texas country artist, at themaryclaremusic.com. EasTex Services, an active Google Ads management project for a chimney sweep business, at eastexservices.com. You can see them all in the portfolio section of this page.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "portfolio",
+   "keywords": [
+    "portfolio",
+    "work",
+    "projects",
+    "examples",
+    "past work",
+    "recent work",
+    "show me your work",
+    "what have you done",
+    "client work",
+    "previous work",
+    "eastex"
+   ],
+   "quoteLabel": "Go to the quote form",
+   "quoteService": null
+  },
+  {
+   "answer": "McDowell Media Group is led by Kody McDowell, Founder and CEO, and Kailey McDowell, Creative Director and Brand Designer. Kody leads the business strategy, digital marketing, advertising, website development, client relationships and agency operations. Kailey leads the visual identity and artistic direction, specializing in original logo design, brand identity, digital artwork and creative visual assets.",
+   "chips": [
+    "How do I get a quote?",
+    "What services do you offer?"
+   ],
+   "id": "team",
+   "keywords": [
+    "team",
+    "leadership",
+    "kailey",
+    "kody",
+    "who runs",
+    "who works here",
+    "who is on the team",
+    "meet the team",
+    "about the team",
+    "who is kody",
+    "who is kailey",
+    "who is the founder",
+    "founder",
+    "staff",
+    "people"
+   ],
+   "quoteLabel": null,
+   "quoteService": null
+  }
+ ],
+ "quickReplies": [
+  "What services do you offer?",
+  "Tell me about Google Ads",
+  "How do I get a quote?",
+  "Do you work outside Texarkana?",
+  "Do you offer monthly support?"
+ ],
+ "services": [
+  {
+   "blurb": "A custom website built for your business, designed to look professional and help customers find you and get in touch.",
+   "name": "Custom Website Design & Development",
+   "select": "Custom website"
+  },
+  {
+   "blurb": "A polished press kit for artists and performers, with your bio, photos, music, and booking details in one place.",
+   "name": "Electronic Press Kits",
+   "select": "Electronic press kit"
+  },
+  {
+   "blurb": "A distinctive logo and a consistent look for your business, from colors and fonts to the files you need to use it everywhere.",
+   "name": "Logo Design & Brand Identity",
+   "select": "Logo or branding"
+  },
+  {
+   "blurb": "Printed and digital marketing pieces such as flyers, brochures, and business cards that match your brand.",
+   "name": "Print & Marketing Design",
+   "select": "Print or marketing design"
+  },
+  {
+   "blurb": "Practical digital tools for your business, such as forms, documents, and simple systems that save time.",
+   "name": "Digital Products & Business Tools",
+   "select": "Something else"
+  },
+  {
+   "blurb": "A clear plan for how your business shows up online, so your website, social pages, and marketing work together.",
+   "name": "Digital Marketing & Brand Strategy",
+   "select": "Digital marketing or strategy"
+  },
+  {
+   "blurb": "Plain-language training and guidance on the tools your business uses, so you feel confident using them.",
+   "name": "Technology Training & Guidance",
+   "select": "Technology training"
+  },
+  {
+   "blurb": "Ongoing help with the digital side of your business, from updates and forms to day-to-day support. Available month to month.",
+   "name": "Digital Business Support",
+   "select": "Business support or automation"
+  },
+  {
+   "blurb": "Simple automation that takes repetitive work off your plate, such as follow-ups and routine tasks.",
+   "name": "Workflow Automation",
+   "select": "Business support or automation"
+  },
+  {
+   "blurb": "Complete Google Ads setup and management: keyword research, local and regional targeting, ad copy, budget optimization, conversion and performance tracking, and ongoing monitoring.",
+   "name": "Google Ads Management",
+   "select": "Google Ads management"
+  }
+ ]
+}

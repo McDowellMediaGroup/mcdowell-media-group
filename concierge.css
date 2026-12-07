@@ -1,0 +1,69 @@
+/* MMG Virtual Concierge — brand-matched chat assistant (local only, no external calls) */
+
+.mmg-concierge{position:fixed;right:20px;bottom:20px;z-index:60;font-family:'IBM Plex Sans',system-ui,sans-serif}
+
+/* Floating launcher button */
+.mmg-cg-btn{width:58px;height:58px;border-radius:50%;border:2px solid rgba(255,255,255,.35);cursor:pointer;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(135deg,#0e6fc0,#22b8d6 48%,#f0a428);box-shadow:0 12px 32px -8px rgba(0,0,0,.75);transition:transform .2s ease,box-shadow .2s ease,opacity .2s ease;padding:0}
+.mmg-cg-btn:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 16px 36px -8px rgba(0,0,0,.8)}
+.mmg-cg-btn:focus-visible{outline:2px solid #f0a428;outline-offset:3px}
+.mmg-cg-btn svg{width:28px;height:28px;display:block}
+.mmg-cg-btn .mmg-cg-ic-close{display:none}
+.mmg-cg-btn.open .mmg-cg-ic-chat{display:none}
+.mmg-cg-btn.open .mmg-cg-ic-close{display:block}
+.mmg-cg-btn.mmg-cg-hidden{opacity:0;pointer-events:none;transform:scale(.85)}
+
+/* Chat panel */
+.mmg-cg-panel{position:fixed;right:20px;bottom:92px;width:min(372px,calc(100vw - 32px));height:min(540px,calc(100svh - 120px));display:none;flex-direction:column;overflow:hidden;padding:0;scroll-margin-top:0;border-radius:18px;background:linear-gradient(#10141f,#10141f) padding-box,linear-gradient(135deg,rgba(14,111,192,.55),rgba(34,184,214,.35) 40%,rgba(240,164,40,.55)) border-box;border:1px solid transparent;box-shadow:0 24px 60px -12px rgba(0,0,0,.85);color:#f4f6fa;z-index:60}
+.mmg-cg-panel.open{display:flex}
+
+/* Panel header */
+.mmg-cg-head{display:flex;align-items:center;gap:12px;padding:14px 14px 12px;background:linear-gradient(90deg,rgba(14,111,192,.28),rgba(34,184,214,.16) 45%,rgba(240,164,40,.22));border-bottom:1px solid #232a3d;flex:0 0 auto;position:static;backdrop-filter:none}
+.mmg-cg-logo{width:38px;height:38px;object-fit:contain;flex:0 0 auto}
+.mmg-cg-titles{flex:1 1 auto;min-width:0}
+.mmg-cg-title{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;font-size:16px;line-height:1.2;letter-spacing:.02em;text-transform:none;margin:0;color:#f4f6fa}
+.mmg-cg-sub{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#f0a428;margin:3px 0 0}
+.mmg-cg-close{flex:0 0 auto;width:32px;height:32px;border-radius:50%;border:1px solid #232a3d;background:#0c0f1a;color:#b6bfcf;font-size:20px;line-height:1;cursor:pointer;padding:0}
+.mmg-cg-close:hover{color:#f4f6fa;border-color:#f0a428}
+
+/* Messages */
+.mmg-cg-body{flex:1 1 auto;overflow-y:auto;padding:16px 14px;display:flex;flex-direction:column;gap:10px;scrollbar-width:thin}
+.mmg-cg-msg{max-width:88%;padding:11px 14px;border-radius:14px;font-size:15px;line-height:1.55;white-space:pre-wrap;word-wrap:break-word}
+.mmg-cg-msg.bot{align-self:flex-start;background:#151b2c;border:1px solid #232a3d;border-radius:14px 14px 14px 4px;color:#f4f6fa}
+.mmg-cg-msg.user{align-self:flex-end;background:#f0a428;color:#14100a;border-radius:14px 14px 4px 14px;font-weight:500}
+.mmg-cg-msg a{color:#f0a428;text-decoration:underline}
+.mmg-cg-msg.user a{color:#14100a}
+.mmg-cg-act{display:block;margin-top:10px}
+.mmg-cg-act-btn{display:inline-block;background:#f0a428;color:#14100a;font-weight:600;font-size:14px;font-family:'IBM Plex Sans',system-ui,sans-serif;border:0;border-radius:999px;padding:9px 16px;cursor:pointer}
+.mmg-cg-act-btn:hover{filter:brightness(1.08)}
+.mmg-cg-act-btn:focus-visible{outline:2px solid #f4f6fa;outline-offset:2px}
+
+/* Quick-reply chips */
+.mmg-cg-chips{flex:0 0 auto;display:flex;gap:8px;overflow-x:auto;padding:0 14px 12px;scrollbar-width:none}
+.mmg-cg-chips::-webkit-scrollbar{display:none}
+.mmg-cg-chip{flex:0 0 auto;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:14px;color:#f4f6fa;background:#0c0f1a;border:1px solid #232a3d;border-radius:999px;padding:7px 14px;cursor:pointer;white-space:nowrap}
+.mmg-cg-chip:hover{color:#f4f6fa;border-color:#f0a428}
+
+/* Input row (overrides the site's generic form styles) */
+.mmg-cg-input{flex:0 0 auto;display:flex;gap:8px;padding:12px 14px;border-top:1px solid #232a3d;background:#0c0f1a;border-radius:0}
+.mmg-cg-input input{flex:1 1 auto;min-width:0;width:auto;background:#10141f;border:1px solid #232a3d;border-radius:999px;color:#f4f6fa;padding:11px 15px;font-size:15px;font-family:'IBM Plex Sans',system-ui,sans-serif;margin-bottom:0}
+.mmg-cg-input input:focus{border-color:#f0a428;outline:none}
+.mmg-cg-input input::placeholder{color:#b6bfcf}
+.mmg-cg-send{flex:0 0 auto;background:#f0a428;color:#14100a;font-weight:600;font-size:15px;font-family:'IBM Plex Sans',system-ui,sans-serif;border:0;border-radius:999px;padding:11px 18px;cursor:pointer}
+.mmg-cg-send:hover{filter:brightness(1.08)}
+.mmg-cg-send:focus-visible{outline:2px solid #f4f6fa;outline-offset:2px}
+.mmg-cg-sr{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* Form highlight when the concierge sends the visitor to the quote form */
+#contact-form.mmg-cg-highlight{box-shadow:0 0 0 3px #f0a428,0 0 0 7px rgba(240,164,40,.25);transition:box-shadow .3s ease}
+
+/* Mobile */
+@media (max-width:760px){
+  .mmg-concierge{right:16px;bottom:16px}
+  .mmg-cg-btn{width:54px;height:54px}
+  .mmg-cg-panel{right:16px;bottom:84px;width:calc(100vw - 32px);height:min(560px,calc(100svh - 108px))}
+  .mmg-cg-msg{font-size:14.5px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .mmg-cg-btn,.mmg-cg-panel{transition:none}
+}
